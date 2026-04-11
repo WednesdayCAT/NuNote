@@ -7,15 +7,26 @@
             <span class="text-2xl">📝</span>
             <span>文章管理</span>
           </NuxtLink>
-          <UButton 
-            to="/articles/new" 
-            icon="i-heroicons-plus" 
-            color="blue"
-            variant="solid"
-            size="sm"
-          >
-            新建文章
-          </UButton>
+          <div class="flex items-center gap-2">
+            <UButton 
+              to="/figma" 
+              icon="i-heroicons-paint-brush" 
+              color="purple"
+              variant="soft"
+              size="sm"
+            >
+              Figma 演示
+            </UButton>
+            <UButton 
+              to="/articles/new" 
+              icon="i-heroicons-plus" 
+              color="blue"
+              variant="solid"
+              size="sm"
+            >
+              新建文章
+            </UButton>
+          </div>
         </div>
       </div>
     </nav>
